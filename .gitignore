@@ -1,0 +1,11 @@
+node_modules
+.next
+.env
+.env.local
+.private-uploads
+next-env.d.ts
+tsconfig.tsbuildinfo
+
+.data
+prisma/dev.db
+prisma/dev.db-journal
